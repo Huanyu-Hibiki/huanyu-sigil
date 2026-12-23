@@ -1,0 +1,51 @@
+{
+  "schema_version": "1.0",
+  "slug": "pulsepad",
+  "name": "脉笺",
+  "name_en": "PulsePad",
+  "handle": "pulsepad",
+  "tagline": "把零散灵感折叠成清晰结构",
+  "entity_type": "personal-product",
+  "inheritance": "endorsed",
+  "endorsed_by": "huanyu-hibiki",
+  "archetype": "portal-frame",
+  "params": {
+    "corner_ratio": 0.2,
+    "stroke_ratio": 0.09,
+    "gap_ratio": 0.06,
+    "optical_offset_y": -0.005,
+    "seal_style": "yang",
+    "motif": "arch-gate",
+    "glyph": "H",
+    "cut_angle_deg": 30,
+    "fold_angle": 30,
+    "inner_offset": 0.06,
+    "opening_ratio": 0.36,
+    "slab_count": 3,
+    "step_offset": 0.08,
+    "ear_style": "cat",
+    "expression": "calm",
+    "eye_scale": 1.0
+  },
+  "palette": {
+    "ink": "#141619",
+    "accent": "#2B5B84",
+    "accent_dark": "#6AA8DF",
+    "paper": "#F7F6F2",
+    "dark_surface": "#111317"
+  },
+  "typography": {
+    "cjk_font": "Noto Serif SC, Source Han Serif SC, Songti SC, serif",
+    "latin_font": "Inter, system-ui, -apple-system, sans-serif",
+    "mono_font": "JetBrains Mono, ui-monospace, Menlo, monospace"
+  },
+  "motion": "slit-breathe",
+  "container_style": "squircle",
+  "cliche_blacklist": [
+    "鹅毛笔",
+    "铅笔",
+    "书本",
+    "灯泡",
+    "气泡框"
+  ]
+}

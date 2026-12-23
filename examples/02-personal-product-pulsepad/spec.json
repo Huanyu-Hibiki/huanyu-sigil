@@ -1,0 +1,24 @@
+{
+  "slug": "pulsepad",
+  "name": "脉笺",
+  "name_en": "PulsePad",
+  "handle": "pulsepad",
+  "tagline": "把零散灵感折叠成清晰结构",
+  "entity_type": "personal-product",
+  "inheritance": "endorsed",
+  "archetype": "portal-frame",
+  "params": {
+    "corner_ratio": 0.22,
+    "stroke_ratio": 0.09,
+    "gap_ratio": 0.06,
+    "optical_offset_y": -0.005,
+    "inner_offset": 0.06,
+    "opening_ratio": 0.36
+  },
+  "palette": {
+    "accent": "#2B5B84",
+    "accent_dark": "#6AA8DF"
+  },
+  "motion": "slit-breathe",
+  "cliche_blacklist": ["鹅毛笔", "铅笔", "书本", "灯泡", "气泡框"]
+}

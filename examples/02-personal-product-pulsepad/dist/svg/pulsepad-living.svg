@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-labelledby="sigil-title">
+  <title id="sigil-title">脉笺 logo</title>
+  <style>@media (prefers-reduced-motion: no-preference) {.sigil-accent, .sigil-detail { transform-origin: 128px 128px; animation: sigilBreathe 4.2s ease-in-out infinite; }@keyframes sigilBreathe { 0%, 100% { opacity: 1; } 50% { opacity: 0.72; } }}</style>
+  <g class="sigil-root" transform="translate(0 -1.28)">
+  <path class="sigil-primary" fill="#141619" d="M70.4 32 H185.6 A38.4 38.4 0 0 1 224 70.4 V144.9 H195.49 V81.8 A21.29 21.29 0 0 0 174.2 60.51 H81.8 A21.29 21.29 0 0 0 60.51 81.8 V174.2 A21.29 21.29 0 0 0 81.8 195.49 H185.6 V224 H70.4 A38.4 38.4 0 0 1 32 185.6 V70.4 A38.4 38.4 0 0 1 70.4 32 Z"/>
+  <path class="sigil-accent" fill="#2B5B84" d="M132.93 87.45 H146.11 A8.38 8.38 0 0 1 154.49 95.83 V168.16 A8.38 8.38 0 0 1 146.11 176.54 H132.93 A8.38 8.38 0 0 1 124.55 168.16 V95.83 A8.38 8.38 0 0 1 132.93 87.45 Z"/>
+  </g>
+</svg>

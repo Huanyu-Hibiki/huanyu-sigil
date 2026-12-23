@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256"><title>脉笺 app icon light</title><rect width="256" height="256" rx="57.6" fill="#F7F6F2"/><g transform="translate(43.52 43.52) scale(0.66)"><g class="sigil-root" transform="translate(0 -0.64)">
+  <path class="sigil-primary" fill="#141619" d="M72.32 32 H183.68 A40.32 40.32 0 0 1 224 72.32 V142.91 H189.79 V86 A19.79 19.79 0 0 0 170 66.21 H86 A19.79 19.79 0 0 0 66.21 86 V170 A19.79 19.79 0 0 0 86 189.79 H183.68 V224 H72.32 A40.32 40.32 0 0 1 32 183.68 V72.32 A40.32 40.32 0 0 1 72.32 32 Z"/>
+  <path class="sigil-accent" fill="#2B5B84" d="M132.12 91.22 H146.92 A10.56 10.56 0 0 1 157.48 101.78 V162.22 A10.56 10.56 0 0 1 146.92 172.78 H132.12 A10.56 10.56 0 0 1 121.56 162.22 V101.78 A10.56 10.56 0 0 1 132.12 91.22 Z"/>
+  </g></g></svg>

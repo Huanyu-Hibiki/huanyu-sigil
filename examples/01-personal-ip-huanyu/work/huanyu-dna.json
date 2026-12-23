@@ -1,0 +1,50 @@
+{
+  "schema_version": "1.0",
+  "slug": "huanyu",
+  "name": "环宇",
+  "name_en": "HUANYU",
+  "handle": "huanyu-hibiki",
+  "tagline": "独立创造 · 清晰结构",
+  "entity_type": "personal-ip",
+  "inheritance": "origin",
+  "endorsed_by": null,
+  "archetype": "modern-seal",
+  "params": {
+    "corner_ratio": 0.2,
+    "stroke_ratio": 0.09,
+    "gap_ratio": 0.06,
+    "optical_offset_y": -0.01,
+    "seal_style": "yang",
+    "motif": "arch-gate",
+    "glyph": "H",
+    "cut_angle_deg": 30,
+    "fold_angle": 30,
+    "inner_offset": 0.06,
+    "opening_ratio": 0.36,
+    "slab_count": 3,
+    "step_offset": 0.08,
+    "ear_style": "cat",
+    "expression": "calm",
+    "eye_scale": 1.0
+  },
+  "palette": {
+    "ink": "#141619",
+    "accent": "#C84B31",
+    "accent_dark": "#E5735B",
+    "paper": "#F7F6F2",
+    "dark_surface": "#111317"
+  },
+  "typography": {
+    "cjk_font": "Noto Serif SC, Source Han Serif SC, Songti SC, serif",
+    "latin_font": "Inter, system-ui, -apple-system, sans-serif",
+    "mono_font": "JetBrains Mono, ui-monospace, Menlo, monospace"
+  },
+  "motion": "stamp-settle",
+  "container_style": "squircle",
+  "cliche_blacklist": [
+    "四角星",
+    "齿轮",
+    "神经网络点阵",
+    "现成黑体首字母圆圈"
+  ]
+}

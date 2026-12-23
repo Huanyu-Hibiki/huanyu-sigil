@@ -1,0 +1,28 @@
+{
+  "slug": "huanyu",
+  "name": "环宇",
+  "name_en": "HUANYU",
+  "handle": "huanyu-hibiki",
+  "tagline": "独立创造 · 清晰结构",
+  "entity_type": "personal-ip",
+  "inheritance": "origin",
+  "archetype": "modern-seal",
+  "params": {
+    "corner_ratio": 0.2,
+    "stroke_ratio": 0.09,
+    "gap_ratio": 0.06,
+    "optical_offset_y": -0.01,
+    "seal_style": "yang",
+    "motif": "arch-gate"
+  },
+  "palette": {
+    "ink": "#141619",
+    "accent": "#C84B31",
+    "accent_dark": "#E5735B",
+    "paper": "#F7F6F2",
+    "dark_surface": "#111317"
+  },
+  "motion": "stamp-settle",
+  "container_style": "squircle",
+  "cliche_blacklist": ["四角星", "齿轮", "神经网络点阵", "现成黑体首字母圆圈"]
+}

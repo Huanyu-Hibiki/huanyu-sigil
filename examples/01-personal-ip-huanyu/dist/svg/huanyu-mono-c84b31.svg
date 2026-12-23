@@ -1,0 +1,8 @@
+<svg fill="#C84B31" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256" role="img" aria-labelledby="sigil-title">
+  <title id="sigil-title">环宇 logo</title>
+  <g class="sigil-root" transform="translate(0 -2.56)">
+  <path class="sigil-accent" fill="#C84B31" fill-rule="evenodd" d="M69.2 30 H186.8 A39.2 39.2 0 0 1 226 69.2 V186.8 A39.2 39.2 0 0 1 186.8 226 H69.2 A39.2 39.2 0 0 1 30 186.8 V69.2 A39.2 39.2 0 0 1 69.2 30 Z M75.69 50.29 A25.4 25.4 0 0 0 50.29 75.69 V180.31 A25.4 25.4 0 0 0 75.69 205.71 H180.31 A25.4 25.4 0 0 0 205.71 180.31 V75.69 A25.4 25.4 0 0 0 180.31 50.29 Z"/>
+  <path class="sigil-primary" fill="#C84B31" d="M68.29 187.71 V128 A59.71 59.71 0 0 1 187.71 128 V187.71 H169.04 V128 A41.04 41.04 0 0 0 86.96 128 V187.71 Z"/>
+  <path class="sigil-detail" fill="#C84B31" d="M114.56 172.27 A13.44 13.44 0 1 1 141.44 172.27 A13.44 13.44 0 1 1 114.56 172.27 Z"/>
+  </g>
+</svg>

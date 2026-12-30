@@ -1,13 +1,13 @@
 ---
 name: huanyu-sigil
-description: "个人 IP / 个人品牌与个人产品的 Logo 基因设计与触点编译 Skill（取拉丁语 sigillum 印章/信物之意）。支持灵魂切片访谈、brand-dna.json 血缘继承、标准化 LOGO-DESIGN.md 规范、现代印章与中英双轨排版、参数化 SVG 与三级 Optical LOD、离线 Logo Lab 滑块微调、自适应生图路由（有生图能力的模型如 Gemini/ChatGPT/Grok 按需直调，无生图能力则输出可复制提示词与参考图包）、反 AI 科技味几何审计、实景压测，以及一键编译自适应 favicon、双安全区头像、落款水印、CSS Tokens、TSX 组件、README 片段与 CLI Banner。"
+description: "朱白（huanyu-sigil）——个人 IP / 个人品牌与个人产品的 Logo 基因设计与触点编译 Skill（取传统篆刻「朱白相生、计白当黑」与拉丁语 sigillum 印章/信物之意）。支持灵魂切片访谈、brand-dna.json 血缘继承、标准化 LOGO-DESIGN.md 规范、现代印章与中英双轨排版、参数化 SVG 与三级 Optical LOD、离线 Logo Lab 滑块微调、自适应生图路由（有生图能力的模型如 Gemini/ChatGPT/Grok 按需直调，无生图能力则输出可复制提示词与参考图包）、反 AI 科技味几何审计、实景压测，以及一键编译自适应 favicon、双安全区头像、落款水印、CSS Tokens、TSX 组件、README 片段与 CLI Banner。"
 metadata:
   version: "0.2.0"
 ---
 
-# huanyu-sigil
+# 朱白 · huanyu-sigil
 
-取拉丁语 *sigillum*（印章、信物）之义。Logo 的本质是 **0.3 秒内激活身份认同、且能在全平台数字触点低摩擦复用的最小熵识别密钥**。
+取中国传统篆刻「朱白相生、计白当黑」之义，对应拉丁语 *sigillum*（印章、信物）。Logo 的本质是 **0.3 秒内激活身份认同、且能在全平台数字触点低摩擦复用的最小熵识别密钥**。
 
 ## 四条不可破底线
 

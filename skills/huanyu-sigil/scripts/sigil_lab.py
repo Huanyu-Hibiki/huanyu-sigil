@@ -20,7 +20,7 @@ HTML_TEMPLATE = r"""<!DOCTYPE html>
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>__PAGE_TITLE__ — huanyu-sigil Logo Lab</title>
+<title>__PAGE_TITLE__ — 朱白 · huanyu-sigil Logo Lab</title>
 <style>
 :root{--bg:#f4f3ef;--card:#ffffff;--ink:#141619;--muted:#64686f;--line:#e2e0d9;--accent:#c84b31}
 *{box-sizing:border-box;margin:0;padding:0}
@@ -70,7 +70,7 @@ pre.dna{margin-top:14px;background:#141619;color:#e6e8eb;padding:12px;border-rad
 <div class="shell">
   <header>
     <div>
-      <h1>huanyu-sigil · 离线交互调参工作台</h1>
+      <h1>朱白 · huanyu-sigil 离线交互调参工作台</h1>
       <p>零 CDN 纯本地运行 · 调整参数后可一键下载干净静态 SVG 或复制 brand-dna.json 回传编译全平台触点</p>
     </div>
     <div class="tabs" id="tabs"></div>

@@ -1,6 +1,6 @@
-# huanyu-sigil
+# 朱白 · huanyu-sigil
 
-> 取拉丁语 *sigillum*（印章、信物）之义，与 [huanyu-stilus](https://github.com/Huanyu-Hibiki)（铁笔）成对：一支笔写你的观点，一枚印签你的作品。
+> 取中国传统篆刻「朱白相生、计白当黑」之义，对应拉丁语 *sigillum*（印章、信物），与 [huanyu-stilus](https://github.com/Huanyu-Hibiki)（铁笔）成对：一支铁笔秉笔直书，一方朱白钤印立信。
 
 面向**个人 IP / 个人品牌**与**个人产品**的参数化 Logo 基因设计与触点编译 Skill——零第三方依赖（纯 Python 3.9+ 标准库 + 离线零 CDN 单文件 HTML），把「画一张静态图」重构为「沉淀可继承的视觉基因 → 裸奔过审 → 交互微调 → 编译全平台上线资产」。
 

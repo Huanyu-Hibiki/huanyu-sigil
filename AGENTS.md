@@ -1,7 +1,7 @@
 # huanyu-sigil AGENTS.md
 
 ## 项目简介
-- 定位：面向个人 IP / 个人品牌与个人产品的 Logo 基因设计与触点编译 Skill（`huanyu-sigil`，取拉丁语 *sigillum*「印章 / 信物」之义，与 `huanyu-stilus` 铁笔成对）。
+- 定位：面向个人 IP / 个人品牌与个人产品的 Logo 基因设计与触点编译 Skill（`朱白 · huanyu-sigil`，取传统篆刻「朱白相生、计白当黑」与拉丁语 *sigillum*「印章 / 信物」之义，与 `huanyu-stilus` 铁笔成对）。
 - 技术栈：零第三方依赖内核（Python 3.9+ 标准库 + 离线零 CDN 单文件 HTML）；自动探测本地渲染后端（`cairosvg` / `rsvg-convert` / `inkscape` / `resvg` / Chrome / macOS `qlmanage`），可选解耦生图展示。
 - 核心链路：灵魂切片 / 血缘检测 → 词图联想与反陈词滥调 → 参数化基因构造与规范成文（`dna_forge.py` + `prompt_forge.py`）→ 按任务形态与宿主生图能力双通道执行 → 黑白裸奔审计与实景压测（`sigil_audit.py` + `battlefield_sim.py`）→ 离线交互微调定稿（`sigil_lab.py`）→ 全触点编译上线资产（`compile_touchpoints.py`）。
 

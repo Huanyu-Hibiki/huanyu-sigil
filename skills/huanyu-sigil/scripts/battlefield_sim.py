@@ -205,14 +205,14 @@ def build_battlefield(
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>{html.escape(brand_name)} — huanyu-sigil Battlefield Simulator</title>
+<title>{html.escape(brand_name)} — 朱白 · huanyu-sigil Battlefield Simulator</title>
 <style>:root{{--accent:{accent}}}{CSS}</style>
 </head>
 <body class="{body_cls}">
 <div class="wrap">
   <header>
     <div>
-      <h1>{html.escape(brand_name)} · 实景战场压测场</h1>
+      <h1>{html.escape(brand_name)} · 朱白实景战场压测场</h1>
       <p>零 CDN 纯本地运行 · 先用灰度裸奔模式通过几何与 16px 检验，再切回彩色看真实信息流辨识度</p>
     </div>
     <div class="controls">
